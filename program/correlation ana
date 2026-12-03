@@ -1,0 +1,9 @@
+library(readxl)
+
+diabetest1 <- read_excel("NARA.xlsx")
+
+data <- table(diabetest1$Age, diabetest1$Insulin)
+
+print(data)
+
+chisq.test(data)
